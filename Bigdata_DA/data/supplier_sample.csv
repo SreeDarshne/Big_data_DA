@@ -1,0 +1,201 @@
+supplier_code,supplier_name,country,industry,financial_score,delivery_performance,compliance_score,esg_score,market_reputation,status,created_at
+SUP00001,International Metals Corp 1,India,Machinery,88.46,85.44,85.89,100,63.53,active,2024-09-05T11:14:38.538307
+SUP00002,Superior Textiles Ltd 2,Japan,Chemicals,35.96,53.66,48.94,31.46,51.87,active,2025-09-25T11:14:38.538367
+SUP00003,Superior Energy Ltd 3,Mexico,Automotive,82.42,78.59,74.33,82.64,76.22,active,2024-08-01T11:14:38.538390
+SUP00004,Advanced Automotive Solutions 4,South Korea,Pharmaceuticals,84.94,69.37,78.44,66.48,82.96,active,2025-03-29T11:14:38.538407
+SUP00005,Advanced Automotive Ltd 5,Australia,Energy,100,86.72,89.11,80.89,100,active,2025-06-19T11:14:38.538424
+SUP00006,Precision Chemicals Ltd 6,China,Metals,70.1,50.6,76.58,82.43,69.59,active,2023-12-13T11:14:38.538446
+SUP00007,Advanced Metals Manufacturing 7,USA,Automotive,69.68,57.92,73.03,100,86.27,active,2025-11-05T11:14:38.538462
+SUP00008,Premier Metals Corp 8,Netherlands,Textiles,99.44,100,80.57,98.04,100,active,2024-05-05T11:14:38.538479
+SUP00009,Superior Textiles Ltd 9,USA,Food & Beverage,100,62.33,99.43,98.18,100,active,2025-06-30T11:14:38.538513
+SUP00010,Precision Food & Beverage Solutions 10,Spain,Food & Beverage,95.95,85.33,77.04,80.6,76.89,active,2024-08-03T11:14:38.538533
+SUP00011,United Energy Ltd 11,USA,Automotive,64.64,60.5,68.31,67.42,57.4,active,2023-12-24T11:14:38.538563
+SUP00012,Quality Food & Beverage Manufacturing 12,Canada,Machinery,68.98,60.94,63.51,41.32,64.63,active,2025-09-14T11:14:38.538577
+SUP00013,Superior Automotive Ltd 13,Japan,Food & Beverage,86.6,90.09,97.38,100,95.86,active,2025-07-31T11:14:38.538591
+SUP00014,United Pharmaceuticals Group 14,Canada,Plastics,24.05,30.29,38.7,43.25,31.78,active,2025-02-10T11:14:38.538605
+SUP00015,Quality Pharmaceuticals Ltd 15,UK,Food & Beverage,100,86.96,71.59,82.99,100,active,2024-05-14T11:14:38.538619
+SUP00016,International Food & Beverage Group 16,Germany,Energy,90.06,85.88,100,71.67,75.45,inactive,2024-04-09T11:14:38.538633
+SUP00017,United Textiles Group 17,China,Textiles,62.79,94.13,86.47,84.0,71.92,active,2025-08-25T11:14:38.538646
+SUP00018,International Food & Beverage Inc 18,UK,Pharmaceuticals,79.74,71.23,94.3,71.86,100,active,2025-10-31T11:14:38.538662
+SUP00019,Premier Textiles Inc 19,India,Food & Beverage,47.23,38.68,42.35,38.07,18.27,active,2025-08-06T11:14:38.538677
+SUP00020,Premier Textiles Ltd 20,Mexico,Plastics,96.23,79.65,90.62,100,95.0,active,2024-04-29T11:14:38.538690
+SUP00021,Global Textiles Inc 21,Australia,Electronics,48.06,36.42,42.55,50.91,48.0,active,2024-02-12T11:14:38.538705
+SUP00022,Premier Machinery Corp 22,China,Chemicals,67.23,90.75,75.52,73.48,67.64,active,2025-02-08T11:14:38.538718
+SUP00023,Quality Food & Beverage Ltd 23,Netherlands,Plastics,54.57,87.96,71.32,56.18,57.87,active,2025-08-29T11:14:38.538731
+SUP00024,Superior Machinery Solutions 24,Brazil,Automotive,82.59,76.34,100,90.27,100,active,2024-05-25T11:14:38.538747
+SUP00025,International Chemicals Solutions 25,France,Automotive,67.82,56.97,64.94,86.59,59.83,active,2025-04-26T11:14:38.538765
+SUP00026,Advanced Machinery Solutions 26,Netherlands,Electronics,64.24,55.99,67.19,64.9,40.77,active,2024-07-20T11:14:38.538782
+SUP00027,Premier Automotive Inc 27,Brazil,Energy,59.84,93.1,69.39,42.36,70.74,active,2025-09-22T11:14:38.538796
+SUP00028,United Machinery Group 28,Italy,Food & Beverage,74.29,81.44,82.35,95.61,50.36,active,2024-08-30T11:14:38.538814
+SUP00029,United Automotive Group 29,China,Plastics,35.65,11.63,26.1,25.48,65.32,active,2024-08-29T11:14:38.538828
+SUP00030,United Textiles Manufacturing 30,Spain,Metals,73.14,70.79,82.69,55.37,89.99,active,2025-02-03T11:14:38.538841
+SUP00031,Precision Pharmaceuticals Industries 31,Japan,Automotive,81.33,95.89,84.83,90.41,95.96,inactive,2023-11-27T11:14:38.538854
+SUP00032,Superior Textiles Manufacturing 32,Italy,Machinery,27.62,12.5,31.59,48.08,7.79,active,2025-03-29T11:14:38.538867
+SUP00033,Precision Pharmaceuticals Manufacturing 33,Canada,Pharmaceuticals,82.34,67.83,83.47,56.77,67.02,active,2025-06-23T11:14:38.538880
+SUP00034,Precision Textiles Manufacturing 34,Netherlands,Machinery,62.64,66.12,71.17,88.46,68.33,active,2025-03-24T11:14:38.538893
+SUP00035,United Food & Beverage Manufacturing 35,USA,Energy,71.15,74.53,60.66,47.87,72.5,active,2025-05-21T11:14:38.538908
+SUP00036,Premier Textiles Corp 36,India,Electronics,77.89,80.41,55.9,77.32,55.27,active,2025-08-23T11:14:38.538921
+SUP00037,Advanced Energy Manufacturing 37,Germany,Energy,86.4,70.95,74.12,92.05,71.73,active,2024-06-25T11:14:38.538934
+SUP00038,Premier Machinery Ltd 38,Mexico,Metals,46.73,58.7,45.02,55.07,30.82,active,2024-07-20T11:14:38.538948
+SUP00039,International Textiles Group 39,Japan,Plastics,66.91,70.89,73.12,98.36,73.01,active,2025-02-17T11:14:38.538961
+SUP00040,Global Metals Ltd 40,Germany,Food & Beverage,65.37,51.82,41.41,56.48,33.65,active,2024-08-07T11:14:38.538973
+SUP00041,Quality Metals Solutions 41,France,Machinery,85.15,72.1,64.63,88.39,68.98,active,2024-12-20T11:14:38.538986
+SUP00042,Advanced Automotive Manufacturing 42,Japan,Textiles,79.77,74.31,80.45,95.14,74.52,active,2025-09-23T11:14:38.539000
+SUP00043,Premier Electronics Inc 43,Netherlands,Plastics,80.77,81.62,62.27,79.22,74.87,inactive,2025-01-01T11:14:38.539014
+SUP00044,United Metals Group 44,Canada,Plastics,44.47,43.9,65.05,28.71,57.61,active,2024-02-23T11:14:38.539026
+SUP00045,United Pharmaceuticals Solutions 45,Germany,Pharmaceuticals,97.88,87.21,78.66,78.64,89.49,active,2025-08-28T11:14:38.539224
+SUP00046,United Machinery Corp 46,Brazil,Food & Beverage,75.95,40.71,39.39,63.59,55.61,active,2024-12-29T11:14:38.539238
+SUP00047,Precision Textiles Solutions 47,Brazil,Plastics,62.86,83.06,90.36,56.57,72.79,active,2023-12-19T11:14:38.539252
+SUP00048,Advanced Energy Corp 48,Spain,Pharmaceuticals,42.38,22.36,46.98,53.61,39.31,inactive,2024-08-19T11:14:38.539268
+SUP00049,Superior Chemicals Industries 49,Germany,Pharmaceuticals,84.5,100,85.01,100,98.77,active,2025-08-10T11:14:38.539280
+SUP00050,Quality Machinery Corp 50,Japan,Metals,53.44,48.8,80.48,43.64,48.32,active,2025-02-08T11:14:38.539294
+SUP00051,International Electronics Industries 51,India,Food & Beverage,73.35,62.98,87.75,77.09,79.76,active,2024-07-24T11:14:38.539307
+SUP00052,Precision Plastics Group 52,Japan,Plastics,89.22,56.27,66.53,89.18,62.4,active,2025-08-29T11:14:38.539323
+SUP00053,Advanced Electronics Inc 53,Mexico,Textiles,75.74,52.01,55.98,38.44,53.65,active,2024-04-22T11:14:38.539336
+SUP00054,Precision Electronics Inc 54,Mexico,Plastics,86.73,75.33,61.88,62.89,96.5,active,2024-06-19T11:14:38.539350
+SUP00055,Global Pharmaceuticals Group 55,Netherlands,Pharmaceuticals,96.64,92.94,79.51,100,76.51,active,2023-12-19T11:14:38.539363
+SUP00056,Quality Metals Corp 56,India,Automotive,90.15,89.87,100,84.68,97.48,active,2024-08-21T11:14:38.539376
+SUP00057,Global Electronics Inc 57,Spain,Electronics,86.82,100,98.44,100,66.7,active,2025-05-13T11:14:38.539388
+SUP00058,Premier Food & Beverage Group 58,South Korea,Textiles,38.26,23.88,49.87,61.61,36.11,active,2023-12-16T11:14:38.539407
+SUP00059,Advanced Machinery Industries 59,UK,Plastics,37.7,25.68,23.62,47.65,35.41,inactive,2025-01-10T11:14:38.539420
+SUP00060,Global Energy Industries 60,Canada,Textiles,66.52,55.28,44.97,57.59,44.21,active,2024-02-12T11:14:38.539433
+SUP00061,Premier Automotive Industries 61,South Korea,Electronics,42.65,61.63,29.45,32.54,56.43,active,2025-05-13T11:14:38.539446
+SUP00062,Premier Textiles Manufacturing 62,Canada,Textiles,65.59,60.81,50.19,95.73,84.9,active,2025-03-22T11:14:38.539463
+SUP00063,Precision Electronics Inc 63,Brazil,Automotive,52.57,73.21,59.47,45.85,81.53,active,2023-12-18T11:14:38.539476
+SUP00064,Advanced Machinery Corp 64,China,Electronics,67.54,100,85.48,80.74,89.16,active,2025-06-23T11:14:38.539490
+SUP00065,Premier Machinery Industries 65,Germany,Plastics,48.52,42.63,62.79,93.28,69.3,active,2024-11-02T11:14:38.539503
+SUP00066,Superior Electronics Group 66,UK,Food & Beverage,62.58,87.83,46.15,55.51,46.48,active,2024-01-21T11:14:38.539516
+SUP00067,Premier Energy Ltd 67,Germany,Metals,96.12,100,100,82.54,100,active,2025-01-29T11:14:38.539529
+SUP00068,Global Pharmaceuticals Corp 68,France,Food & Beverage,93.68,74.22,75.36,75.59,83.75,active,2024-05-19T11:14:38.539559
+SUP00069,International Plastics Solutions 69,Japan,Energy,75.54,65.76,68.47,42.49,23.84,active,2024-07-06T11:14:38.539572
+SUP00070,Quality Automotive Corp 70,France,Energy,100,98.39,98.75,76.78,80.66,active,2024-10-14T11:14:38.539585
+SUP00071,United Machinery Group 71,Australia,Food & Beverage,73.3,100,73.75,100,84.72,active,2024-10-21T11:14:38.539599
+SUP00072,Superior Pharmaceuticals Solutions 72,USA,Energy,98.47,100,86.33,81.56,77.86,active,2025-09-17T11:14:38.539615
+SUP00073,United Automotive Inc 73,Netherlands,Metals,69.85,100,61.82,66.61,100,inactive,2024-02-19T11:14:38.539629
+SUP00074,Advanced Electronics Ltd 74,UK,Textiles,48.78,83.47,65.9,75.36,78.25,active,2025-08-29T11:14:38.539641
+SUP00075,United Machinery Group 75,Canada,Chemicals,95.72,100,78.09,100,67.1,active,2025-05-31T11:14:38.539654
+SUP00076,Precision Textiles Ltd 76,Spain,Metals,45.32,69.11,65.45,51.48,77.74,active,2024-05-18T11:14:38.539667
+SUP00077,Global Food & Beverage Inc 77,Japan,Pharmaceuticals,80.85,67.76,90.38,94.57,73.44,active,2023-11-19T11:14:38.539679
+SUP00078,Precision Electronics Group 78,USA,Plastics,54.97,79.02,41.39,31.86,44.37,active,2025-01-16T11:14:38.539695
+SUP00079,Superior Automotive Group 79,Netherlands,Automotive,60.29,79.71,47.82,57.02,55.02,active,2025-05-20T11:14:38.539708
+SUP00080,Superior Chemicals Industries 80,Netherlands,Pharmaceuticals,58.83,51.09,57.09,58.32,68.35,active,2025-05-11T11:14:38.539721
+SUP00081,Superior Chemicals Ltd 81,Canada,Automotive,52.58,70.55,71.05,43.37,63.16,active,2024-08-03T11:14:38.539736
+SUP00082,International Energy Solutions 82,Brazil,Machinery,62.07,40.37,62.46,68.87,30.16,active,2024-04-02T11:14:38.539749
+SUP00083,Global Plastics Corp 83,Spain,Chemicals,80.7,75.83,74.47,72.48,65.22,active,2024-05-22T11:14:38.539762
+SUP00084,Global Chemicals Corp 84,France,Automotive,29.12,44.87,54.51,58.29,86.07,inactive,2025-06-08T11:14:38.539775
+SUP00085,Precision Pharmaceuticals Solutions 85,Mexico,Automotive,81.34,98.47,90.59,53.05,72.24,active,2025-08-05T11:14:38.539793
+SUP00086,Premier Food & Beverage Inc 86,Spain,Plastics,64.44,100,100,89.39,90.61,active,2024-06-07T11:14:38.539806
+SUP00087,Premier Energy Group 87,China,Pharmaceuticals,91.18,100,66.36,57.28,83.96,active,2023-12-17T11:14:38.539819
+SUP00088,Quality Food & Beverage Solutions 88,Japan,Textiles,69.59,98.19,68.02,82.26,67.31,inactive,2024-08-14T11:14:38.539837
+SUP00089,Premier Food & Beverage Manufacturing 89,India,Pharmaceuticals,78.11,72.31,64.35,77.94,96.04,active,2025-07-04T11:14:38.539850
+SUP00090,Premier Machinery Corp 90,Australia,Food & Beverage,70.1,89.11,53.64,93.31,70.29,active,2024-06-12T11:14:38.539864
+SUP00091,Superior Automotive Manufacturing 91,Mexico,Chemicals,90.89,81.61,84.31,100,86.95,active,2024-08-06T11:14:38.539877
+SUP00092,Premier Metals Industries 92,India,Metals,91.45,73.62,100,97.32,100,active,2024-09-05T11:14:38.539889
+SUP00093,Quality Energy Solutions 93,USA,Metals,79.32,82.66,93.33,94.48,82.55,active,2023-12-29T11:14:38.539901
+SUP00094,Global Machinery Manufacturing 94,Canada,Electronics,91.85,53.66,56.02,81.39,84.0,active,2024-11-20T11:14:38.539915
+SUP00095,Superior Pharmaceuticals Corp 95,France,Metals,77.99,100,94.39,61.63,100,active,2025-06-23T11:14:38.539928
+SUP00096,Global Food & Beverage Corp 96,France,Textiles,51.5,7.98,49.39,39.61,50.01,active,2025-01-20T11:14:38.539941
+SUP00097,Precision Plastics Group 97,France,Pharmaceuticals,74.64,86.79,99.28,76.4,93.5,active,2024-08-25T11:14:38.539954
+SUP00098,International Chemicals Industries 98,UK,Textiles,56.81,49.61,78.46,81.85,85.24,active,2025-09-26T11:14:38.539968
+SUP00099,Global Automotive Industries 99,South Korea,Machinery,60.82,92.97,59.83,32.38,84.51,active,2025-10-04T11:14:38.539983
+SUP00100,Global Energy Ltd 100,South Korea,Plastics,58.85,61.88,44.5,50.09,29.93,active,2024-10-29T11:14:38.539996
+SUP00101,Premier Plastics Solutions 101,Italy,Metals,93.19,97.9,78.06,68.45,64.0,active,2025-04-18T11:14:38.540009
+SUP00102,Quality Automotive Manufacturing 102,South Korea,Chemicals,49.23,47.54,42.77,45.0,55.6,active,2025-05-31T11:14:38.540021
+SUP00103,United Automotive Ltd 103,Spain,Pharmaceuticals,71.89,88.36,60.88,88.91,31.78,active,2024-02-21T11:14:38.540035
+SUP00104,Precision Energy Corp 104,China,Chemicals,75.4,59.32,59.36,62.56,57.94,active,2024-01-23T11:14:38.540048
+SUP00105,Global Automotive Solutions 105,China,Textiles,93.95,100,86.65,73.39,100,active,2025-02-25T11:14:38.540060
+SUP00106,International Metals Industries 106,China,Energy,65.55,81.36,70.77,57.66,54.48,inactive,2024-11-28T11:14:38.540073
+SUP00107,Advanced Food & Beverage Manufacturing 107,India,Machinery,94.38,93.69,100,81.69,88.75,active,2023-12-08T11:14:38.540086
+SUP00108,Precision Plastics Group 108,Japan,Chemicals,51.61,48.03,51.76,52.42,35.87,active,2024-09-26T11:14:38.540102
+SUP00109,Quality Automotive Inc 109,Canada,Food & Beverage,55.58,57.28,76.12,41.44,22.28,active,2024-12-08T11:14:38.540117
+SUP00110,Quality Plastics Inc 110,Canada,Electronics,100,100,99.74,80.44,96.07,inactive,2024-11-12T11:14:38.540135
+SUP00111,Quality Textiles Solutions 111,USA,Automotive,23.71,55.54,39.61,12.21,33.06,inactive,2024-04-12T11:14:38.540148
+SUP00112,Advanced Energy Industries 112,India,Automotive,94.6,91.73,90.97,50.04,100,active,2024-10-30T11:14:38.540160
+SUP00113,Global Electronics Ltd 113,Mexico,Chemicals,82.11,60.96,93.13,100,98.77,active,2025-05-26T11:14:38.540173
+SUP00114,Quality Energy Inc 114,Canada,Electronics,62.9,29.88,58.3,68.72,42.75,active,2024-03-07T11:14:38.540185
+SUP00115,United Electronics Solutions 115,Canada,Pharmaceuticals,37.74,49.9,55.35,36.14,58.08,inactive,2023-11-22T11:14:38.540200
+SUP00116,Quality Electronics Industries 116,China,Metals,48.08,58.31,65.05,43.27,40.23,active,2025-05-15T11:14:38.540213
+SUP00117,Advanced Energy Group 117,Japan,Food & Beverage,66.51,80.45,99.83,49.66,70.93,active,2024-12-19T11:14:38.540230
+SUP00118,Precision Machinery Manufacturing 118,France,Pharmaceuticals,64.93,77.31,89.98,76.71,67.83,active,2024-01-07T11:14:38.540246
+SUP00119,Advanced Pharmaceuticals Corp 119,India,Energy,79.7,84.32,86.59,72.26,80.18,active,2024-07-13T11:14:38.540265
+SUP00120,Premier Machinery Industries 120,Australia,Plastics,100,86.26,97.29,100,93.39,active,2025-08-09T11:14:38.540278
+SUP00121,Global Pharmaceuticals Group 121,Australia,Pharmaceuticals,65.35,61.21,73.75,35.69,71.92,active,2025-10-01T11:14:38.540294
+SUP00122,Advanced Plastics Industries 122,Brazil,Metals,79.47,28.75,65.24,76.15,51.49,active,2025-07-16T11:14:38.540307
+SUP00123,Global Chemicals Manufacturing 123,UK,Energy,55.14,49.39,45.0,41.64,45.87,active,2025-08-12T11:14:38.540319
+SUP00124,Advanced Chemicals Inc 124,India,Energy,80.11,95.98,75.45,71.93,69.5,active,2024-07-20T11:14:38.540333
+SUP00125,Advanced Automotive Industries 125,Australia,Textiles,60.69,73.28,78.65,60.01,25.14,active,2024-09-09T11:14:38.540345
+SUP00126,United Food & Beverage Industries 126,Spain,Energy,71.66,67.62,59.74,36.77,70.46,active,2024-04-10T11:14:38.540358
+SUP00127,Quality Automotive Industries 127,Japan,Energy,32.19,55.8,49.72,55.59,63.35,inactive,2025-09-10T11:14:38.540371
+SUP00128,Precision Chemicals Industries 128,Germany,Metals,92.62,100,83.94,100,98.69,active,2025-01-19T11:14:38.540388
+SUP00129,Precision Chemicals Group 129,Canada,Machinery,41.97,68.74,44.87,33.67,45.36,active,2024-05-07T11:14:38.540401
+SUP00130,Quality Metals Group 130,Brazil,Machinery,45.35,57.98,44.84,44.73,62.2,active,2025-10-07T11:14:38.540415
+SUP00131,Global Food & Beverage Ltd 131,Germany,Automotive,58.09,58.04,55.67,34.9,67.26,active,2025-03-14T11:14:38.540427
+SUP00132,Superior Food & Beverage Inc 132,Australia,Pharmaceuticals,71.77,86.9,67.46,56.4,74.57,active,2024-03-13T11:14:38.540440
+SUP00133,Quality Electronics Inc 133,South Korea,Machinery,80.24,65.47,72.38,83.42,61.54,active,2025-03-07T11:14:38.540452
+SUP00134,Global Metals Group 134,Italy,Metals,84.5,58.15,70.53,72.26,85.29,active,2024-08-05T11:14:38.540464
+SUP00135,Global Automotive Ltd 135,Spain,Energy,83.97,67.09,62.01,90.72,68.54,active,2025-04-06T11:14:38.540477
+SUP00136,Quality Food & Beverage Industries 136,India,Food & Beverage,100,86.34,100,88.79,100,active,2024-05-11T11:14:38.540492
+SUP00137,Quality Automotive Manufacturing 137,Mexico,Plastics,81.7,67.91,84.08,95.98,100,active,2025-10-23T11:14:38.540505
+SUP00138,Premier Food & Beverage Inc 138,Japan,Machinery,65.16,49.3,55.67,18.52,49.0,active,2025-02-18T11:14:38.540520
+SUP00139,Quality Pharmaceuticals Industries 139,Spain,Chemicals,75.7,88.87,41.25,70.89,48.58,active,2024-05-21T11:14:38.540532
+SUP00140,United Automotive Industries 140,China,Electronics,25.56,32.54,42.3,53.13,36.71,inactive,2024-07-02T11:14:38.540551
+SUP00141,Advanced Electronics Solutions 141,Netherlands,Machinery,100,65.61,100,100,100,active,2025-02-23T11:14:38.540564
+SUP00142,Precision Plastics Solutions 142,Japan,Food & Beverage,89.18,75.23,100,100,100,active,2025-08-05T11:14:38.540577
+SUP00143,Premier Automotive Group 143,Netherlands,Machinery,64.43,59.3,100,63.03,94.71,active,2025-04-06T11:14:38.540592
+SUP00144,International Textiles Solutions 144,India,Electronics,67.96,94.29,100,93.94,82.67,active,2023-11-10T11:14:38.540604
+SUP00145,Precision Metals Inc 145,Italy,Pharmaceuticals,91.01,64.96,100,100,83.56,active,2025-08-23T11:14:38.540618
+SUP00146,Quality Food & Beverage Inc 146,Brazil,Machinery,81.65,57.32,85.43,73.86,72.9,inactive,2025-01-10T11:14:38.540632
+SUP00147,Premier Machinery Inc 147,France,Automotive,100,100,74.99,100,98.89,active,2024-08-06T11:14:38.540644
+SUP00148,International Energy Solutions 148,Spain,Chemicals,92.94,91.93,88.95,63.57,100,active,2025-03-05T11:14:38.540659
+SUP00149,Advanced Textiles Group 149,China,Automotive,82.47,88.94,72.03,100,56.85,active,2024-03-10T11:14:38.540672
+SUP00150,Precision Chemicals Group 150,France,Machinery,97.31,90.79,57.11,88.52,77.68,active,2024-03-01T11:14:38.540685
+SUP00151,United Chemicals Group 151,UK,Machinery,39.17,80.6,67.29,100,64.7,active,2024-07-24T11:14:38.540700
+SUP00152,Precision Plastics Ltd 152,South Korea,Textiles,100,95.76,100,87.78,70.54,active,2024-08-06T11:14:38.540713
+SUP00153,Superior Metals Solutions 153,South Korea,Automotive,72.24,73.59,62.7,57.07,52.71,active,2024-12-04T11:14:38.540726
+SUP00154,Quality Chemicals Group 154,Canada,Energy,59.39,64.63,61.38,88.43,67.53,active,2024-09-09T11:14:38.540739
+SUP00155,United Metals Group 155,France,Plastics,99.02,99.75,81.65,87.91,100,active,2024-11-22T11:14:38.540752
+SUP00156,United Metals Ltd 156,Brazil,Pharmaceuticals,93.05,80.98,99.73,57.41,94.59,active,2025-05-02T11:14:38.540764
+SUP00157,United Plastics Solutions 157,Italy,Machinery,100,96.11,92.5,100,100,active,2025-05-01T11:14:38.540776
+SUP00158,Quality Metals Industries 158,France,Energy,74.6,75.72,94.9,99.81,95.76,active,2024-02-15T11:14:38.540790
+SUP00159,International Pharmaceuticals Inc 159,Germany,Food & Beverage,37.75,48.88,34.92,19.74,33.28,active,2024-09-01T11:14:38.540803
+SUP00160,Premier Metals Ltd 160,Canada,Textiles,51.49,57.1,56.86,43.12,50.22,active,2025-10-30T11:14:38.540815
+SUP00161,Quality Machinery Industries 161,Canada,Machinery,73.61,60.55,83.99,96.46,79.1,active,2025-01-31T11:14:38.540827
+SUP00162,Quality Metals Solutions 162,Germany,Energy,37.52,63.81,57.92,51.94,32.3,active,2024-08-14T11:14:38.540840
+SUP00163,United Textiles Manufacturing 163,USA,Plastics,88.7,100,100,100,100,active,2024-03-16T11:14:38.540852
+SUP00164,Premier Food & Beverage Manufacturing 164,Japan,Electronics,83.85,54.83,65.26,62.59,66.7,active,2025-01-16T11:14:38.540864
+SUP00165,International Pharmaceuticals Manufacturing 165,Spain,Machinery,100,49.81,76.92,65.77,79.8,active,2025-02-28T11:14:38.540878
+SUP00166,Advanced Machinery Group 166,Canada,Automotive,73.39,58.41,60.64,97.11,88.35,active,2023-11-28T11:14:38.540890
+SUP00167,Quality Chemicals Manufacturing 167,Germany,Metals,0,39.5,22.25,0,10.84,active,2024-03-27T11:14:38.540909
+SUP00168,Global Electronics Corp 168,South Korea,Plastics,45.68,72.71,41.17,49.21,51.3,active,2025-04-15T11:14:38.540928
+SUP00169,International Chemicals Industries 169,Australia,Pharmaceuticals,100,100,91.64,64.81,89.14,active,2025-11-07T11:14:38.540942
+SUP00170,Quality Electronics Corp 170,Mexico,Chemicals,58.41,74.81,23.91,48.06,60.02,active,2025-03-19T11:14:38.540954
+SUP00171,Advanced Pharmaceuticals Group 171,Spain,Pharmaceuticals,78.72,70.67,100,97.85,81.74,active,2025-04-04T11:14:38.540971
+SUP00172,United Automotive Corp 172,China,Automotive,74.71,66.04,72.23,93.76,75.75,active,2025-02-28T11:14:38.540983
+SUP00173,Advanced Electronics Manufacturing 173,Netherlands,Textiles,65.38,81.3,66.1,78.23,46.73,active,2024-06-20T11:14:38.540996
+SUP00174,Global Chemicals Inc 174,China,Machinery,46.78,73.15,48.75,42.59,76.56,active,2025-08-26T11:14:38.541008
+SUP00175,Advanced Metals Manufacturing 175,Italy,Machinery,88.38,83.68,73.45,83.94,87.54,active,2025-04-14T11:14:38.541022
+SUP00176,International Textiles Industries 176,Italy,Food & Beverage,58.47,55.94,51.8,31.86,56.15,inactive,2025-09-13T11:14:38.541035
+SUP00177,Premier Plastics Inc 177,Brazil,Metals,56.72,29.98,56.55,61.56,55.58,active,2025-10-09T11:14:38.541047
+SUP00178,International Plastics Group 178,Brazil,Chemicals,57.55,93.23,73.42,70.56,72.41,active,2024-03-31T11:14:38.541062
+SUP00179,Premier Pharmaceuticals Manufacturing 179,USA,Metals,100,72.41,90.05,84.18,95.17,active,2025-02-04T11:14:38.541076
+SUP00180,Global Pharmaceuticals Ltd 180,Spain,Metals,100,100,89.54,100,99.59,active,2024-12-25T11:14:38.541088
+SUP00181,United Plastics Inc 181,India,Plastics,80.19,62.54,61.24,40.4,65.18,active,2025-10-15T11:14:38.541104
+SUP00182,Superior Electronics Manufacturing 182,South Korea,Machinery,33.78,53.35,23.54,56.82,49.71,active,2024-09-05T11:14:38.541116
+SUP00183,Precision Chemicals Group 183,Mexico,Automotive,79.84,81.56,82.39,76.52,86.0,active,2025-03-11T11:14:38.541129
+SUP00184,United Pharmaceuticals Manufacturing 184,Spain,Energy,65.52,72.97,71.07,52.63,71.27,active,2024-05-09T11:14:38.541142
+SUP00185,International Automotive Ltd 185,Spain,Textiles,76.84,49.15,91.79,78.29,66.83,active,2024-11-09T11:14:38.541155
+SUP00186,Premier Electronics Group 186,Netherlands,Plastics,81.91,60.25,72.82,84.96,81.68,active,2025-07-07T11:14:38.541167
+SUP00187,Advanced Automotive Corp 187,Germany,Food & Beverage,38.52,20.33,47.64,57.94,35.68,active,2024-07-24T11:14:38.541180
+SUP00188,Quality Electronics Group 188,South Korea,Machinery,44.48,57.22,59.74,57.97,62.83,active,2025-10-04T11:14:38.541195
+SUP00189,Quality Electronics Corp 189,UK,Machinery,71.62,74.87,78.25,52.7,50.11,active,2024-10-13T11:14:38.541208
+SUP00190,Superior Machinery Inc 190,China,Electronics,64.35,73.11,85.2,100,62.73,active,2024-07-13T11:14:38.541219
+SUP00191,Advanced Metals Manufacturing 191,Spain,Electronics,92.37,53.92,59.85,66.76,65.2,active,2025-05-12T11:14:38.541233
+SUP00192,Global Chemicals Solutions 192,India,Pharmaceuticals,63.28,39.25,45.2,85.27,46.01,active,2024-05-02T11:14:38.541245
+SUP00193,United Electronics Solutions 193,Canada,Electronics,81.11,100,91.69,72.48,98.99,active,2025-09-09T11:14:38.541257
+SUP00194,International Chemicals Industries 194,South Korea,Machinery,36.99,9.17,15.23,0,55.12,active,2024-01-24T11:14:38.541273
+SUP00195,Superior Food & Beverage Industries 195,India,Pharmaceuticals,36.4,65.04,46.08,58.97,69.93,inactive,2024-10-04T11:14:38.541286
+SUP00196,Superior Energy Ltd 196,South Korea,Energy,79.42,93.18,87.79,75.71,84.16,active,2024-12-16T11:14:38.541300
+SUP00197,Superior Plastics Corp 197,UK,Food & Beverage,84.92,90.53,84.67,93.51,98.74,active,2025-05-22T11:14:38.541313
+SUP00198,International Plastics Manufacturing 198,Netherlands,Energy,86.85,73.44,71.91,90.45,91.44,active,2025-01-11T11:14:38.541328
+SUP00199,International Chemicals Solutions 199,India,Plastics,80.91,68.62,74.57,63.67,79.66,active,2025-04-12T11:14:38.541343
+SUP00200,Advanced Food & Beverage Corp 200,USA,Machinery,72.34,45.17,61.0,80.71,81.9,active,2025-08-11T11:14:38.541356
